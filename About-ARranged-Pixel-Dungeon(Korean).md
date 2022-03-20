@@ -4,7 +4,7 @@
 
 [개발자 유튜브](https://www.youtube.com/channel/UClgfBpJwM06nOU9jDkgVjvw)
 
-녹픽던 마이너 갤러리에서 활동하고 있는 Luna_Moon이 개발하고 있는 [Shattered Pixel Dungeon](https://namu.wiki/w/Shattered%20Pixel%20Dungeon?from=%EB%85%B9%ED%94%BD%EB%8D%98)을 기반으로 한 픽셀 던전의 파생작. 이 게임의 명칭은 Arranged와 [돌격소총](https://namu.wiki/w/%EB%8F%8C%EA%B2%A9%EC%86%8C%EC%B4%9D)의 약칭인 AR을 합친 중의적인 의미를 담고 있다. 약칭 총픽던.
+녹픽던 마이너 갤러리에서 활동하고 있는 Luna_Moon이 개발하고 있는, [Shattered Pixel Dungeon](https://namu.wiki/w/Shattered%20Pixel%20Dungeon?from=%EB%85%B9%ED%94%BD%EB%8D%98)을 기반으로 한 픽셀 던전의 파생작. 이 게임의 명칭은 Arranged와 [돌격소총](https://namu.wiki/w/%EB%8F%8C%EA%B2%A9%EC%86%8C%EC%B4%9D)의 약칭인 AR을 합친 중의적인 의미를 담고 있다. 약칭 총픽던.
 
 픽셀 던전을 좋아하는 사람이[1] 스스로 코드 짜서 만드는 게임이라 그런지 컨텐츠가 추가되는 주요 업데이트 주기가 매우 빨라 못해도 3\~4일마다 새로운 버전이 올라온다. 피드백도 녹픽던 마이너 갤러리를 통해 받아 버그 수정판이 몇 시간 이내에 올라올 정도이며 하루 지나면 버그 수정판이 2\~3번 갱신되는 수준이다.
 
