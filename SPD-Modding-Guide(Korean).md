@@ -5,3 +5,4 @@
 - [도트 찍기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=25569&search_head=60&page=1)
 - [UI 색 바꾸기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=27619&search_head=60&page=1)
 - 버프 획득 시 무한로딩이 걸리는 경우 act()에 spend(TICK)이 들어가 있는지 체크
+- 버프가 메인메뉴 갔다 왔을 때 증발하는 경우 초기에 지정해주는 값에 외부 참조가 있는지 체크
