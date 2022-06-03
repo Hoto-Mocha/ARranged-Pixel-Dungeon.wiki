@@ -1,1 +1,1 @@
-![recipe](https://user-images.githubusercontent.com/76470428/163701509-d5a395d0-0c86-4e7e-a20f-2675141658f7.png)
+![recipe_new](https://user-images.githubusercontent.com/76470428/171864691-a988d56e-1e5b-4571-911e-928c8dbd2543.png)
