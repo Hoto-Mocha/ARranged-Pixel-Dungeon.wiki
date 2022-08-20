@@ -7,5 +7,7 @@
 - [도트 찍기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=25569&search_head=60&page=1)
 - [UI 색 바꾸기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=27619&search_head=60&page=1)
 - [3번째 세부 직업 추가하기](https://m.dcinside.com/board/spd/22335)
+- [직업 추가하기](https://www.youtube.com/watch?v=lxNCMRxwK4w&t=263s&ab_channel=%EC%BD%94%EC%BD%94%EC%95%84)
+- PC 화면에서 버프에 숫자(지속 시간 등)가 뜨게 하는 메소드는 iconTextDisplay()임
 - 버프 획득 시 무한로딩이 걸리는 경우 act()에 spend(TICK)이 들어가 있는지 체크
 - 버프가 메인메뉴 갔다 왔을 때 증발하는 경우 초기에 지정해주는 값에 외부 참조가 있는지 체크
