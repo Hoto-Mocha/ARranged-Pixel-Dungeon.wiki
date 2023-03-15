@@ -9,7 +9,7 @@
 - [3번째 세부 직업 추가하기](https://m.dcinside.com/board/spd/22335)
 - [직업 추가하기](https://www.youtube.com/watch?v=lxNCMRxwK4w&t=263s&ab_channel=%EC%BD%94%EC%BD%94%EC%95%84)
 - PC 화면에서 버프에 숫자(지속 시간 등)가 뜨게 하는 메소드는 iconTextDisplay()임
-- 버프 획득 시 무한로딩이 걸리는 경우 act()에 spend(TICK)이 들어가 있는지 체크
+- 버프 획득 시 무한로딩이 걸리는 경우 act()에 spend(TICK)이 빠져 있지는 않았는지 체크
 - 버프가 메인메뉴 갔다 왔을 때 증발하는 경우 초기에 지정해주는 값에 외부 참조가 있는지 체크
 - [안드로이드 스튜디오에서 한글이 깨질 때](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=eominsuk55&logNo=220494582420)
 - 세이브 로드 시 버프 혹은 아이템이 사라지는 경우 초기값에 외부 참조가 있는지 체크
