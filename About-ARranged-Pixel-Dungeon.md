@@ -1,4 +1,4 @@
-(v2.42.0 기준 업데이트)
+(v2.50.0 기준 업데이트, 미완)
 # 1. 개요
 
 [개발자 깃허브](https://github.com/Hoto-Mocha/ARranged-Pixel-Dungeon)
