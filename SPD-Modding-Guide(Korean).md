@@ -2,7 +2,7 @@
 - [녹픽던 모딩의 기초 - 2](https://m.blog.naver.com/mtj2010/222759912222)
 - [특수맵 추가하기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=30705&search_head=60&page=1)
 - [인벤토리 칸 수 늘리기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=31174&search_head=60&page=1)
-- [안드로이드 스튜디오 단축기 및 기능](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=29713&search_head=60&page=1)
+- [안드로이드 스튜디오 단축키 및 기능](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=29713&search_head=60&page=1)
 - [특성 추가에 따른 줄바꿈이 필요할 때](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=29721&search_head=60&page=1)
 - [도트 찍기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=25569&search_head=60&page=1)
 - [UI 색 바꾸기](https://gall.dcinside.com/mgallery/board/view/?id=spd&no=27619&search_head=60&page=1)
