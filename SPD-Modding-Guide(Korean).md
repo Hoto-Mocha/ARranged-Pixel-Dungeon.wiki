@@ -14,4 +14,4 @@
 - [안드로이드 스튜디오에서 한글이 깨질 때](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=eominsuk55&logNo=220494582420)
 - 세이브 로드 시 버프 혹은 아이템이 사라지는 경우 초기값에 외부 참조가 있는지 체크
 - 세이브 로드 시 버프의 액션버튼이 사라지는 경우 restoreFromBundle()에 ActionIndicator.setAction(this)를 넣을 것
-- 만약 안드로이드 스튜디오에서 실제로는 존재하지 않는 라인이 추가되어 보기 어려운 경우 Settings(Ctrl+Alt+S) - Inlay Hints - Code vision을 비활성화할 것
+- 만약 안드로이드 스튜디오에서 실제로는 존재하지 않는 라인이 추가되어 보기 불편할 경우 Settings(Ctrl+Alt+S) - Inlay Hints - Code vision을 비활성화할 것
