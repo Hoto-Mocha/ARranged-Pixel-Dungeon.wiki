@@ -15,3 +15,4 @@
 - 세이브 로드 시 버프 혹은 아이템이 사라지는 경우 초기값에 외부 참조가 있는지 체크
 - 세이브 로드 시 버프의 액션버튼이 사라지는 경우 restoreFromBundle()에 ActionIndicator.setAction(this)를 넣을 것
 - 만약 안드로이드 스튜디오에서 실제로는 존재하지 않는 라인이 추가되어 보기 불편할 경우 Settings(Ctrl+Alt+S) - Inlay Hints - Code vision을 비활성화할 것
+- callBack()을 사용할 때 턴을 소모하지 않으면 다음 동작까지 행동을 지연시킬 수 있다(ex. 공격 후 다음 행동시 데미지 등)
