@@ -17,7 +17,6 @@
 - 만약 안드로이드 스튜디오에서 실제로는 존재하지 않는 라인이 추가되어 보기 불편할 경우 Settings(Ctrl+Alt+S) - Inlay Hints - Code vision을 비활성화할 것
 - callBack()을 사용할 때 턴을 소모하지 않으면 다음 동작까지 행동을 지연시킬 수 있다(ex. 공격 후 다음 행동시 데미지 등)
 - 공격 시 번개 이펙트 및 연쇄 데미지 효과를 주고 싶다면 다음 코드를 적절히 변형해 사용할 것
-- 만약 아이템의 강화수치가 1 이상인데도 보이지 않는다면 levelKnown을 true로 만들어볼 것
 > ArrayList<Lightning.Arc> arcs = new ArrayList<>();
 > 	ArrayList<Char> affected = new ArrayList<>();
 > 	affected.clear();
@@ -66,3 +65,4 @@
 > A에 method();가 선언되어 있고, Member에서 그것을 오버라이드했다면(만약 오버라이드하지 않았을 경우 Member는 추상클래스가 되어야 한다) a.method()는 Member클래스에서 구현한 메서드가 선언된다.
 
 - [모바일 로그캣 생성방법](https://055055.tistory.com/8)
+- 만약 아이템의 강화수치가 1 이상인데도 보이지 않는다면 levelKnown을 true로 만들어볼 것
