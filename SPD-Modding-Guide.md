@@ -39,6 +39,8 @@
 > HeroSelectScene.java에서 icon(new Image(cl.spritesheet(), 0, 90, 12, 15));를 임의의 좌표로 바꾸면 된다
 - 가방 창의 슬롯 색을 바꾸고 싶다면 InventorySlot.java로 가면 된다
 > InventoryPane.java의 BagButton클래스는 전체 스케일의 UI에서 특수 가방 탭 색에 사용된다.
+- 특정 타일이 맵 밖이 아닌지를 판별하는 조건
+> if (c >= 0 && c < Dungeon.level.length())
 ----
 - 인스턴스에 대하여
 > '인스턴스를 생성한다' 라는 말은 설계도로부터 물건을 찍어내는 작업으로 비유할 수 있다. 클래스 하나를 가지고 독립적인 물체를 생산해 내어 사용하는 것이다.
