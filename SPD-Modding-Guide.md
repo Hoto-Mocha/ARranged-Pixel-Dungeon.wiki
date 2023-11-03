@@ -39,6 +39,7 @@
 > HeroSelectScene.java에서 icon(new Image(cl.spritesheet(), 0, 90, 12, 15));를 임의의 좌표로 바꾸면 된다
 - 가방 창의 슬롯 색을 바꾸고 싶다면 InventorySlot.java로 가면 된다
 > InventoryPane.java의 BagButton클래스는 전체 스케일의 UI에서 특수 가방 탭 색에 사용된다.
+> WndRanking.java -> ItemButton, QuickSlotButton (둘 다) -> createChildren() -> bg 색도 변경해야 랭킹의 아이템 슬롯 색깔이 바뀜
 - 특정 타일이 맵 밖이 아닌지를 판별하는 조건
 > if (c >= 0 && c < Dungeon.level.length())
 - PathFinder.NEIGHBORS~ 를 사용하지 않고 범위를 지정하는 방법 : PathFinder.buildDistanceMap 활용
