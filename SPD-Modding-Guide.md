@@ -44,6 +44,7 @@
 > if (c >= 0 && c < Dungeon.level.length())
 - PathFinder.NEIGHBORS~ 를 사용하지 않고 범위를 지정하는 방법 : PathFinder.buildDistanceMap 활용
 - 신규 층 추가를 했는데, 내려가는 계단이 작동을 안 하면 Hero.handle()에서 `Dungeon.depth < 26`를 바꿔볼 것
+- 버프창 갱신하는 코드는 `BuffIndicator.refreshHero();`다.
 ----
 - 인스턴스에 대하여
 > '인스턴스를 생성한다' 라는 말은 설계도로부터 물건을 찍어내는 작업으로 비유할 수 있다. 클래스 하나를 가지고 독립적인 물체를 생산해 내어 사용하는 것이다.
