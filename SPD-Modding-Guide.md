@@ -35,10 +35,6 @@
 > 
 > 	hero.sprite.parent.addToFront( new Lightning( arcs, null ) );
 > 	Sample.INSTANCE.play( Assets.Sounds.LIGHTNING );
-- 영웅 스프라이트 이미지의 크기를 늘리고 싶다면
-> HeroSprite.java의 tiers() 메소드 내에서 SmartTexture texture = TextureCache.get( Assets.Sprites.ROGUE );에서 Assets.Sprites.ROGUE를 크기를 늘려 놓은 스프라이트로 바꿀 필요가 있다
-- 영웅 선택 창의 영웅 대표 이미지를 바꾸고 싶다면
-> HeroSelectScene.java에서 icon(new Image(cl.spritesheet(), 0, 90, 12, 15));를 임의의 좌표로 바꾸면 된다
 - 가방 창의 슬롯 색을 바꾸고 싶다면 InventorySlot.java로 가면 된다
 > InventoryPane.java의 BagButton클래스는 전체 스케일의 UI에서 특수 가방 탭 색에 사용된다.
 > WndRanking.java -> ItemButton, QuickSlotButton (둘 다) -> createChildren() -> bg 색도 변경해야 랭킹의 아이템 슬롯 색깔이 바뀜
