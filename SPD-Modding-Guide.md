@@ -116,3 +116,4 @@
 
 - [모바일 로그캣 생성방법](https://055055.tistory.com/8)
 - 만약 아이템의 강화수치가 1 이상인데도 보이지 않는다면 levelKnown을 true로 만들어볼 것
+- 벽 파괴 시 전장의 안개가 사라지지 않는 문제 → Dungeon.level.discoverable[좌표]를 true로 만들 것. 다만 주변 벽 또한 안개가 걷혀야 하기 때문에 PathFinder.NEIGHBOURS9와 for문을 사용해 타겟 좌표 주변 3x3범위의 Dungeon.level.discoverable[좌표]를 전부 true로 만들자.
